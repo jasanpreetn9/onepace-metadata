@@ -784,10 +784,10 @@
   anime_episodes: 45, 48 - 53
   episodes_adapted: "6"
   filler_episodes: "51"
-  time_saved_mins: "63"
-  time_saved_mins_value: 63
-  time_saved_percent: 50.25%
-  time_saved_percent_value: 50.25
+  time_saved_mins: "66"
+  time_saved_mins_value: 66
+  time_saved_percent: 53.03%
+  time_saved_percent_value: 53.03
   status: ""
   episodes:
     - id: 702404357-000
@@ -1157,10 +1157,10 @@
     end: 91
   episodes_adapted: "14"
   filler_episodes: ""
-  time_saved_mins: "63"
-  time_saved_mins_value: 63
-  time_saved_percent: 21.55%
-  time_saved_percent_value: 21.55
+  time_saved_mins: "72"
+  time_saved_mins_value: 72
+  time_saved_percent: 24.72%
+  time_saved_percent_value: 24.72
   status: ""
   episodes:
     - id: 793018827-001
@@ -1325,10 +1325,10 @@
     end: 130
   episodes_adapted: "40"
   filler_episodes: 99, 102
-  time_saved_mins: "283"
-  time_saved_mins_value: 283
-  time_saved_percent: 33.71%
-  time_saved_percent_value: 33.71
+  time_saved_mins: "285"
+  time_saved_mins_value: 285
+  time_saved_percent: 33.99%
+  time_saved_percent_value: 33.99
   status: ""
   episodes:
     - id: 209591769-001
@@ -1889,10 +1889,10 @@
   anime_episodes: 153 - 195, 203
   episodes_adapted: "44"
   filler_episodes: ""
-  time_saved_mins: "279"
-  time_saved_mins_value: 279
-  time_saved_percent: 30.29%
-  time_saved_percent_value: 30.29
+  time_saved_mins: "290"
+  time_saved_mins_value: 290
+  time_saved_percent: 31.43%
+  time_saved_percent_value: 31.43
   status: ""
   episodes:
     - id: 277573788-001
@@ -2890,10 +2890,10 @@
     end: 312
   episodes_adapted: "45"
   filler_episodes: 291 - 292, 303
-  time_saved_mins: "356"
-  time_saved_mins_value: 356
-  time_saved_percent: 37.71%
-  time_saved_percent_value: 37.71
+  time_saved_mins: "357"
+  time_saved_mins_value: 357
+  time_saved_percent: 37.84%
+  time_saved_percent_value: 37.84
   status: ""
   episodes:
     - id: 1348628353-001
@@ -3361,10 +3361,10 @@
     end: 325
   episodes_adapted: "11"
   filler_episodes: 317 - 318
-  time_saved_mins: "100"
-  time_saved_mins_value: 100
-  time_saved_percent: 42.62%
-  time_saved_percent_value: 42.62
+  time_saved_mins: "92"
+  time_saved_mins_value: 92
+  time_saved_percent: 39.01%
+  time_saved_percent_value: 39.01
   status: TBR
   episodes:
     - id: 437050304-001
@@ -4246,10 +4246,10 @@
     end: 452
   episodes_adapted: "27"
   filler_episodes: 426 - 429
-  time_saved_mins: "263"
-  time_saved_mins_value: 263
-  time_saved_percent: 45.36%
-  time_saved_percent_value: 45.36
+  time_saved_mins: "267"
+  time_saved_mins_value: 267
+  time_saved_percent: 46.06%
+  time_saved_percent_value: 46.06
   status: TBR
   episodes:
     - id: 293688544-001
@@ -4984,10 +4984,10 @@
     end: 522
   episodes_adapted: "6"
   filler_episodes: ""
-  time_saved_mins: "37"
-  time_saved_mins_value: 37
-  time_saved_percent: 29.08%
-  time_saved_percent_value: 29.08
+  time_saved_mins: "35"
+  time_saved_mins_value: 35
+  time_saved_percent: 27.61%
+  time_saved_percent_value: 27.61
   status: ""
   episodes:
     - id: 1999155271-001
@@ -5062,10 +5062,10 @@
     end: 574
   episodes_adapted: "51"
   filler_episodes: "542"
-  time_saved_mins: "373"
-  time_saved_mins_value: 373
-  time_saved_percent: 34.05%
-  time_saved_percent_value: 34.05
+  time_saved_mins: "375"
+  time_saved_mins_value: 375
+  time_saved_percent: 34.28%
+  time_saved_percent_value: 34.28
   status: TBR
   episodes:
     - id: 2070578030-001
@@ -6823,10 +6823,10 @@
     end: 776
   episodes_adapted: "28"
   filler_episodes: "775"
-  time_saved_mins: "326"
-  time_saved_mins_value: 326
-  time_saved_percent: 54.24%
-  time_saved_percent_value: 54.24
+  time_saved_mins: "318"
+  time_saved_mins_value: 318
+  time_saved_percent: 52.86%
+  time_saved_percent_value: 52.86
   status: TBR
   episodes:
     - id: 1146420179-001

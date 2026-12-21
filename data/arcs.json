@@ -11419,7 +11419,7 @@
     "arc": 36,
     "title": "Egghead",
     "audio_languages": "JA, EN",
-    "subtitle_languages": "EN, AR(7-21), DE(3-22), FR",
+    "subtitle_languages": "EN, EN(DUB)[23], AR(7-21), DE(3-23), FR",
     "resolution": "1080p",
     "manga_chapters": "1058 - 1125",
     "manga_chapter_range": {
@@ -11432,26 +11432,26 @@
       "start": 1086,
       "end": 1155
     },
-    "episodes_adapted": "45",
+    "episodes_adapted": "47",
     "filler_episodes": "",
-    "time_saved_mins": "350",
-    "time_saved_mins_value": 350,
-    "time_saved_percent": "37.09%",
-    "time_saved_percent_value": 37.09,
+    "time_saved_mins": "360",
+    "time_saved_mins_value": 360,
+    "time_saved_percent": "36.57%",
+    "time_saved_percent_value": 36.57,
     "status": "WIP",
     "episodes": [
       {
         "id": "1664435609-000",
         "arc": 36,
         "episode": 0,
-        "title": "Egghead 23 Forward",
+        "title": "Egghead 24 Forward",
         "description": "",
-        "chapters": "Ch. 1097-1125",
+        "chapters": "Ch. 1099-1125",
         "chapter_range": {
-          "start": 1097,
+          "start": 1099,
           "end": 1125
         },
-        "episodes": "Ep. 1131—1155",
+        "episodes": "Ep. 1133—1155",
         "released": "To Be Released",
         "has_extended": false,
         "files": {}
@@ -11981,6 +11981,35 @@
             "crc32": "958F4943",
             "length": "33:56",
             "length_seconds": 2036
+          }
+        }
+      },
+      {
+        "id": "1664435609-023",
+        "arc": 36,
+        "episode": 23,
+        "title": "Ginny",
+        "description": "Kuma lived with Ginny in his old village until the injustices of the world pushed them to join Iva and Dragon as revolutionaries. However, when tragedy befell Ginny, Kuma found a new purpose in life in the newborn she left behind.",
+        "chapters": "Ch. 1097-1098",
+        "chapter_range": {
+          "start": 1097,
+          "end": 1098
+        },
+        "episodes": "Ep. 1131-1132",
+        "released": "2026-12-20",
+        "has_extended": true,
+        "files": {
+          "normal": {
+            "version": "normal",
+            "crc32": "A2AF36C9",
+            "length": "34:35",
+            "length_seconds": 2075
+          },
+          "extended": {
+            "version": "extended",
+            "crc32": "8CDE785C",
+            "length": "36:26",
+            "length_seconds": 2186
           }
         }
       }

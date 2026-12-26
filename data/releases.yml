@@ -6156,6 +6156,22 @@ f4389ed080b50f54ecfd1b0305ccac7ecc8345bc:
     nyaa_url: https://nyaa.si/view/1469161
     torrent_url: https://nyaa.si/download/1469161.torrent
     magnet_uri: magnet:?xt=urn:btih:f4389ed080b50f54ecfd1b0305ccac7ecc8345bc&dn=%5BOne+Pace%5D%5B45-47%5D+Baratie+02+%5B1080p%5D%5BFCF3D074%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce
+f9992cb5d3f6aa133908cce5efb20e8d3004e369:
+    title: '[One Pace][609-610] Fishman Island 04 [1080p][2730F74C].mkv'
+    variant: regular
+    crc32: 2730F74C
+    published_at: "2026-12-26T00:00:00.000Z"
+    changelog:
+        - Completely re-edited from scratch in 1080p.
+        - Added the ED - "Sailing" (from FMI Log).
+        - Lightly edited English subtitles.
+        - Added English dub.
+        - Added EN Dubtitles, Finnish, French, German, Japanese, Spanish, and Turkish subtitles.
+    info_hash: f9992cb5d3f6aa133908cce5efb20e8d3004e369
+    nyaa_url: /go/fishman-island-04?crc32=2730F74C
+    torrent_url: https://onepace.net/torrents/f9992cb5d3f6aa133908cce5efb20e8d3004e369.torrent
+    magnet_uri: magnet:?xt=urn:btih:f9992cb5d3f6aa133908cce5efb20e8d3004e369&dn=%5BOne+Pace%5D%5B609-610%5D+Fishman+Island+04+%5B1080p%5D%5B2730F74C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce
+    normalized_variant: normal
 f26941195bbf98578c8a4f290670306826163e7b:
     title: '[One Pace] Chapter 845-846 [720p][86CA1E99].mkv'
     variant: outdated

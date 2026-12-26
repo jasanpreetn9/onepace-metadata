@@ -5048,8 +5048,8 @@
 - id: "2070578030"
   arc: 29
   title: Fishman Island
-  audio_languages: JA, EN(1-3)
-  subtitle_languages: EN, EN(DUB)[3] DE(1-3), ES(1-3), FI(1-3), FR(1-3), JA(1-3), PT(1,3), RU(1), TR(1-3)
+  audio_languages: JA, EN(1-4)
+  subtitle_languages: EN, EN(DUB)[3-4] DE(1-4), ES(1-4), FI(1-4), FR(1-4), JA(1-4), PT(1,3), RU(1), TR(1-4)
   resolution: 720p,1080p
   manga_chapters: 603 - 653
   manga_chapter_range:
@@ -5062,10 +5062,10 @@
     end: 574
   episodes_adapted: "51"
   filler_episodes: "542"
-  time_saved_mins: "375"
-  time_saved_mins_value: 375
-  time_saved_percent: 34.28%
-  time_saved_percent_value: 34.28
+  time_saved_mins: "372"
+  time_saved_mins_value: 372
+  time_saved_percent: 33.94%
+  time_saved_percent_value: 33.94
   status: TBR
   episodes:
     - id: 2070578030-001
@@ -5132,14 +5132,14 @@
         start: 609
         end: 610
       episodes: Ep. 528-529
-      released: "2013-04-02"
+      released: "2026-12-25"
       has_extended: false
       files:
         normal:
             version: normal
-            crc32: 9E0A91E9
-            length: "28:44"
-            length_seconds: 1724
+            crc32: 2730F74C
+            length: "32:32"
+            length_seconds: 1952
     - id: 2070578030-005
       arc: 29
       episode: 5

@@ -1261,8 +1261,8 @@
     "filler_episodes": "",
     "time_saved_mins": "28",
     "time_saved_mins_value": 28,
-    "time_saved_percent": "68.75%",
-    "time_saved_percent_value": 68.75,
+    "time_saved_percent": "68.21%",
+    "time_saved_percent_value": 68.21,
     "status": "",
     "episodes": [
       {
@@ -12015,5 +12015,57 @@
       }
     ],
     "gid": "1664435609"
+  },
+  {
+    "id": "1641572919",
+    "arc": 37,
+    "title": "Elbaph",
+    "audio_languages": "JA, EN",
+    "subtitle_languages": "EN, EN(DUB), AR, DE, FR, JA",
+    "resolution": "1080p",
+    "manga_chapters": "1126-",
+    "number_of_chapters": "1",
+    "anime_episodes": "1156-",
+    "episodes_adapted": "1",
+    "filler_episodes": "",
+    "time_saved_mins": "4",
+    "time_saved_mins_value": 4,
+    "time_saved_percent": "19.33%",
+    "time_saved_percent_value": 19.33,
+    "status": "WIP",
+    "episodes": [
+      {
+        "id": "1641572919-000",
+        "arc": 37,
+        "episode": 0,
+        "title": "Elbaph 02 Forward",
+        "description": "",
+        "chapters": "Ch. 1127-",
+        "episodes": "Ep. 1157-",
+        "released": "",
+        "has_extended": false,
+        "files": {}
+      },
+      {
+        "id": "1641572919-001",
+        "arc": 37,
+        "episode": 1,
+        "title": "Settling the Score",
+        "description": "",
+        "chapters": "Ch. 1126",
+        "episodes": "Ep. 1156",
+        "released": "2027-01-01",
+        "has_extended": false,
+        "files": {
+          "normal": {
+            "version": "normal",
+            "crc32": "50AB82ED",
+            "length": "19:39",
+            "length_seconds": 1179
+          }
+        }
+      }
+    ],
+    "gid": "1641572919"
   }
 ]

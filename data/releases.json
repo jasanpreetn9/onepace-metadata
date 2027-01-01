@@ -3792,6 +3792,17 @@
     "magnet_uri": "magnet:?xt=urn:btih:8adf31e86f5e7b0f75f163df3c94fc114082448d\u0026dn=%5BOne+Pace%5D%5B853-854%5D+Whole+Cake+Island+16+%5B720p%5D%5B2CA58267%5D.mkv\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80\u0026tr=udp%3A%2F%2Ftracker.publicbt.com%3A80\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337\u0026tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969\u0026tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969\u0026tr=udp%3A%2F%2Fzer0day.ch%3A1337\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969\u0026tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
     "normalized_variant": "outdated"
   },
+  "8b0fccb98a0de0ef904440e09aed46a9de8bfbbe": {
+    "title": "[One Pace][1126] Elbaph 01 [1080p][50AB82ED].mkv",
+    "variant": "regular",
+    "crc32": "50AB82ED",
+    "published_at": "2027-01-01T18:00:00.000Z",
+    "info_hash": "8b0fccb98a0de0ef904440e09aed46a9de8bfbbe",
+    "nyaa_url": "/go/elbaph-01?crc32=50AB82ED",
+    "torrent_url": "https://onepace.net/torrents/8b0fccb98a0de0ef904440e09aed46a9de8bfbbe.torrent",
+    "magnet_uri": "magnet:?xt=urn:btih:8b0fccb98a0de0ef904440e09aed46a9de8bfbbe\u0026dn=%5BOne+Pace%5D%5B1126%5D+Elbaph+01+%5B1080p%5D%5B50AB82ED%5D.mkv\u0026tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce\u0026tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce\u0026tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce\u0026tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce\u0026tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce\u0026tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce\u0026tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce\u0026tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce\u0026tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+    "normalized_variant": "normal"
+  },
   "8bb2c2f222f540c60d0a57fa54a6065e2c2da271": {
     "title": "Wano 33",
     "variant": "regular",
